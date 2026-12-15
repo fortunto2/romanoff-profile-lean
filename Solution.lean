@@ -11,8 +11,8 @@ public import RomanoffProfile.Link
 /-!
 # Proved solution
 
-Comparator checks that each declaration below has exactly the statement of its counterpart in
-`Challenge.lean`, that the definitions agree, and that only the standard axioms are used.
+Comparator compares every definition the statements depend on by value. It checks that each
+declaration below matches its statement in `Challenge.lean` and uses only the standard axioms.
 -/
 
 namespace RomanoffProfile

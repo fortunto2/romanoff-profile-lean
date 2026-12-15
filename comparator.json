@@ -12,22 +12,7 @@
     "RomanoffProfile.link_chain",
     "RomanoffProfile.erdos_profile_pipeline"
   ],
-  "definition_names": [
-    "RomanoffProfile.red",
-    "RomanoffProfile.survivors",
-    "RomanoffProfile.exactAvg",
-    "RomanoffProfile.profile",
-    "RomanoffProfile.survivalFactor",
-    "RomanoffProfile.profileAvg",
-    "RomanoffProfile.jensenBound",
-    "RomanoffProfile.erdosPhi",
-    "RomanoffProfile.IsPrimeAddPow2",
-    "RomanoffProfile.nu",
-    "RomanoffProfile.kappa",
-    "RomanoffProfile.baseR",
-    "RomanoffProfile.unitE",
-    "RomanoffProfile.mixW"
-  ],
+  "definition_names": [],
   "permitted_axioms": [
     "propext",
     "Quot.sound",

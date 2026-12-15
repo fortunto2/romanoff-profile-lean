@@ -1,6 +1,7 @@
 module
 
 public import Mathlib
+public import Challenge.BaseR
 
 @[expose] public section
 
@@ -156,11 +157,6 @@ theorem erdos_set_upper_density (ε : ℝ) (hε : 0 < ε) :
   sorry
 
 /-! ## The link: covering data → shift model → profile bound -/
-
-open Classical in
-/-- Base survivors: exponent classes `r mod T` with `b - 2^r` a unit modulo `Mb`. -/
-noncomputable def baseR (Mb T : ℕ) [NeZero T] (b : ZMod Mb) : Finset (ZMod T) :=
-  Finset.univ.filter fun r : ZMod T => IsUnit (b - 2 ^ r.val)
 
 /-- Kill sets of the units: `{0}` for an active unit, `∅` for an inactive one. -/
 def unitE {n : ℕ} (D : Fin n → ℕ) (e : Fin n → Bool) (u : Fin n) : Finset (ZMod (D u)) :=

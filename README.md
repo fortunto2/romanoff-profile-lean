@@ -19,7 +19,7 @@ all positive integers. Its upper bounds (Habsieger–Roblot 2006: 0.490941, and 
 certificates) rest on the covering-obstruction bound, evaluated in a shift model: the primes split
 into a base, whose survivor set is computed exactly, and units whose effect is averaged.
 
-## What is proved (the compared theorems, `Challenge.lean`)
+## What is proved (the compared theorems, [`Challenge.lean`](Challenge.lean) and [`Challenge/BaseR.lean`](Challenge/BaseR.lean))
 
 Write A(N) = #{odd n ≤ N : n = p + 2ᵏ, p prime, k ≥ 0}. Mathlib has no upper density, so density
 bounds are stated in the equivalent form "for every ε > 0, eventually A(N) ≤ (bound + ε)·N".
@@ -85,12 +85,14 @@ bounds are stated in the equivalent form "for every ε > 0, eventually A(N) ≤ 
 0.4925 is not a competitive value: Habsieger–Roblot (0.490941) and the computed certificates (about
 0.4893) are stronger. Step 3 is an end-to-end, kernel-checked instance, not a new bound.
 
-Comparator checks that `Solution.lean` proves exactly these statements with the definitions of
-`Challenge.lean`, using only `propext`, `Quot.sound` and `Classical.choice`, in Lean's kernel and in
-the independent kernels con-ron and nanoda.
+Comparator checks all nine statements and compares all 14 definitions they depend on by value
+(`definition_names` is empty). The challenge defines [baseR](Challenge/BaseR.lean) separately to
+match Lean's auxiliary proof names in the solution. The permitted axioms are `propext`, `Quot.sound`
+and `Classical.choice`. The verification script runs Lean's kernel and the independent kernels
+con-ron and nanoda.
 
 Also kernel-checked here, not compared (`RomanoffProfile/Certificate*.lean`): primality and the
-multiplicative order of 2 for the certificate's 24 base primes (lcm of the orders = 65520) and its
+multiplicative order of 2 for the certificate's 24 DP base primes (lcm of the orders = 65520) and its
 749 exact-profile unit primes (up to 525,313), by `decide +kernel`, about one minute.
 
 ## What is not formalized

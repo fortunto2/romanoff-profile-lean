@@ -122,8 +122,8 @@ status:
     RomanoffProfile.exact_le_profile_le_jensen_erdos (step 4); RomanoffProfile.link_eq,
     RomanoffProfile.link_chain and RomanoffProfile.erdos_profile_pipeline (step 5, single-prime
     units). Also in the repository, kernel-checked by decide +kernel (no native_decide), not
-    compared: primality and the multiplicative order of 2 for the 24 base primes of the
-    certificate romanoff-c45 v1.2.0 (lcm 65520) and its 749 exact-profile unit primes (up to
+    compared: primality and the multiplicative order of 2 for the certificate's 24 DP base primes
+    (romanoff-c45 v1.2.0, lcm 65520) and its 749 exact-profile unit primes (up to
     525,313). NOT formalized: the numerical evaluation of any record certificate (for v1.2.0:
     1,088,673 base cells, 17,792 units, outward-rounded floating point, 0.48926165), its cell
     aggregation, and units made of several primes (clusters, coupled primes). So this entry does
