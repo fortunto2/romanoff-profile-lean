@@ -126,3 +126,7 @@ mathematician outside the project has reviewed it. Mathematical sources: Romanof
 (1950), Habsieger–Roblot (2006); the averaging steps of D. N. Niedbala Giraudin
 ([Hexagon 2611.00570v1](https://hexagonmath.org/2611.00570v1)) and A. LaVerdi; the certificate
 romanoff-c45 v1.2.0. Licence: Apache-2.0.
+
+## Citation
+
+Archived on Zenodo: [doi:10.5281/zenodo.25238124](https://doi.org/10.5281/zenodo.25238124) (all versions).
