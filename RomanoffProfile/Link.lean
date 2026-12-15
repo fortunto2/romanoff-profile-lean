@@ -34,11 +34,6 @@ namespace RomanoffProfile
 
 open Finset
 
-open Classical in
-/-- Base survivors: exponent classes `r mod T` with `b - 2^r` a unit modulo `Mb`. -/
-noncomputable def baseR (Mb T : ℕ) [NeZero T] (b : ZMod Mb) : Finset (ZMod T) :=
-  Finset.univ.filter fun r : ZMod T => IsUnit (b - 2 ^ r.val)
-
 /-- Kill sets of the units: `{0}` for an active unit, `∅` for an inactive one. -/
 def unitE {n : ℕ} (D : Fin n → ℕ) (e : Fin n → Bool) (u : Fin n) : Finset (ZMod (D u)) :=
   if e u then {0} else ∅

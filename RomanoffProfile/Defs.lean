@@ -98,4 +98,9 @@ noncomputable def nu (M T : ℕ) (a : ZMod M) : ℕ := #{r ∈ Finset.range T | 
 noncomputable def kappa (P : Finset ℕ) (T : ℕ) : ℝ :=
   (∏ q ∈ P, (q : ℝ) / (q - 1)) / (T * Real.log 2)
 
+open Classical in
+/-- Base survivors: exponent classes `r mod T` with `b - 2^r` a unit modulo `Mb`. -/
+noncomputable def baseR (Mb T : ℕ) [NeZero T] (b : ZMod Mb) : Finset (ZMod T) :=
+  Finset.univ.filter fun r : ZMod T => IsUnit (b - 2 ^ r.val)
+
 end RomanoffProfile

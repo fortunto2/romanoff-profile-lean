@@ -1,7 +1,6 @@
 module
 
 public import Mathlib
-public import Challenge.BaseR
 
 @[expose] public section
 
@@ -115,6 +114,11 @@ noncomputable def nu (M T : ℕ) (a : ZMod M) : ℕ := #{r ∈ Finset.range T | 
 `κ = (∏_{q ∈ P} q/(q-1)) / (T log 2)`. -/
 noncomputable def kappa (P : Finset ℕ) (T : ℕ) : ℝ :=
   (∏ q ∈ P, (q : ℝ) / (q - 1)) / (T * Real.log 2)
+
+open Classical in
+/-- Base survivors: exponent classes `r mod T` with `b - 2^r` a unit modulo `Mb`. -/
+noncomputable def baseR (Mb T : ℕ) [NeZero T] (b : ZMod Mb) : Finset (ZMod T) :=
+  Finset.univ.filter fun r : ZMod T => IsUnit (b - 2 ^ r.val)
 
 /-- **The covering-obstruction bound.** For a finite set `P` of odd primes and a positive period `T` with
 `2^T ≡ 1 (mod q)` for all `q ∈ P`, the odd `n ≤ N` of the form `p + 2^k` number at most

@@ -19,7 +19,7 @@ all positive integers. Its upper bounds (Habsieger–Roblot 2006: 0.490941, and 
 certificates) rest on the covering-obstruction bound, evaluated in a shift model: the primes split
 into a base, whose survivor set is computed exactly, and units whose effect is averaged.
 
-## What is proved (the compared theorems, [`Challenge.lean`](Challenge.lean) and [`Challenge/BaseR.lean`](Challenge/BaseR.lean))
+## What is proved (the compared theorems, [`Challenge.lean`](Challenge.lean))
 
 Write A(N) = #{odd n ≤ N : n = p + 2ᵏ, p prime, k ≥ 0}. Mathlib has no upper density, so density
 bounds are stated in the equivalent form "for every ε > 0, eventually A(N) ≤ (bound + ε)·N".
@@ -86,10 +86,11 @@ bounds are stated in the equivalent form "for every ε > 0, eventually A(N) ≤ 
 0.4893) are stronger. Step 3 is an end-to-end, kernel-checked instance, not a new bound.
 
 Comparator checks all nine statements and compares all 14 definitions they depend on by value
-(`definition_names` is empty). The challenge defines [baseR](Challenge/BaseR.lean) separately to
-match Lean's auxiliary proof names in the solution. The permitted axioms are `propext`, `Quot.sound`
-and `Classical.choice`. The verification script runs Lean's kernel and the independent kernels
-con-ron and nanoda.
+(`definition_names` is empty). Palomar compiles [Challenge.lean](Challenge.lean) on its own.
+Both the challenge and [Defs.lean](RomanoffProfile/Defs.lean) define `baseR` after `kappa`
+so Lean generates matching auxiliary proof names for the numeral `2`.
+The permitted axioms are `propext`, `Quot.sound` and `Classical.choice`.
+The verification script runs Lean's kernel and the independent kernels con-ron and nanoda.
 
 Also kernel-checked here, not compared (`RomanoffProfile/Certificate*.lean`): primality and the
 multiplicative order of 2 for the certificate's 24 DP base primes (lcm of the orders = 65520) and its
