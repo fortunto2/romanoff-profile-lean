@@ -99,7 +99,8 @@ noncomputable def kappa (P : Finset ℕ) (T : ℕ) : ℝ :=
   (∏ q ∈ P, (q : ℝ) / (q - 1)) / (T * Real.log 2)
 
 open Classical in
-/-- Base survivors: exponent classes `r mod T` with `b - 2^r` a unit modulo `Mb`. -/
+/-- Base survivors: exponent classes `r mod T` such that `b - 2^r` is a unit modulo `Mb`, where `r` is the
+least nonnegative representative `r.val` with `0 ≤ r < T`. -/
 noncomputable def baseR (Mb T : ℕ) [NeZero T] (b : ZMod Mb) : Finset (ZMod T) :=
   Finset.univ.filter fun r : ZMod T => IsUnit (b - 2 ^ r.val)
 

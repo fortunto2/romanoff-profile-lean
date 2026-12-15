@@ -64,7 +64,7 @@ bounds are stated in the equivalent form "for every ε > 0, eventually A(N) ≤ 
    (Mb = ∏Pb) and unit primes q_u with D_u = ord_{q_u}(2). By the Chinese remainder theorem, a unit
    residue x mod q_u either is not a power of 2 (q_u − D_u residues; it kills nothing) or equals 2ᵗ
    for exactly one t mod D_u (it kills the class r ≡ t). So the obstruction average of step 1 is
-   *exactly* a mixture of shift models: with R(b) = {r : b − 2ʳ a unit mod Mb}, units active
+   *exactly* a mixture of shift models: with R(b) = {r : 0 ≤ r < T, b − 2ʳ is a unit mod Mb} (r is the least nonnegative representative of its class mod T), units active
    independently with probability D_u/q_u and E_u = {0} if active, ∅ if not,
 
    ```

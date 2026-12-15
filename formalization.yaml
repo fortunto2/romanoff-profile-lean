@@ -14,7 +14,7 @@ project:
     progressions). (1) The covering-obstruction bound, for any finite set P of odd primes and
     any positive integer T with 2^T = 1 mod q for q in P: for every eps > 0 and all large N, the
     number of odd n <= N of the form p + 2^k is at most ((1/M) sum over a mod M of min(1/2,
-    kappa nu(a)) + eps) N, where M is the product of P, nu(a) counts the r mod T with a - 2^r a
+    kappa nu(a)) + eps) N, where M is the product of P, nu(a) counts the r in 0 <= r < T for which a - 2^r is a
     unit mod M, and kappa = (prod q/(q-1)) / (T log 2). (2) Erdős' covering progression: no n =
     7629217 mod 11184810 is a prime plus a power of two, hence the upper density is at most 1/2
     - 1/11184810. (3) An explicit bound: step (1) for Erdős' covering set with T = 24, where the
