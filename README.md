@@ -128,6 +128,19 @@ mathematician outside the project has reviewed it. Mathematical sources: Romanof
 ([Hexagon 2611.00570v1](https://hexagonmath.org/2611.00570v1)) and A. LaVerdi; the certificate
 romanoff-c45 v1.2.0. Licence: Apache-2.0.
 
+<!-- related-works:start -->
+## Related works
+
+- Formally verified in Lean 4: [romanoff-profile-lean v1.1.1](https://github.com/fortunto2/romanoff-profile-lean/tree/v1.1.1), [doi:10.5281/zenodo.25238124](https://doi.org/10.5281/zenodo.25238124), Palomar submission pending — the single-prime reduction and the 0.4925 example. The 0.48926165 evaluation is outside the proof. [v1.1.0 archive](https://doi.org/10.5281/zenodo.25238125)
+- Formally verified in Lean 4: [pbk-profile-lean v1.0.1](https://github.com/fortunto2/pbk-profile-lean/tree/v1.0.1), [doi:10.5281/zenodo.25238122](https://doi.org/10.5281/zenodo.25238122), Palomar submission pending — the finite part of Theorem 1, Theorem 2 and Lemma 3 for general bases. Numerical density bounds are outside the proof. [v1.0.0 archive](https://doi.org/10.5281/zenodo.25238123)
+- 45a: Romanoff's constant, upper density of odd p + 2ᵏ in Lean (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-romanoff-profile-lean)
+- Romanoff's constant: new upper and lower bounds and a rigorous enclosure of R_0 (paper) — [DOI 10.5281/zenodo.25206004](https://doi.org/10.5281/zenodo.25206004) · [Hexagon 2612.02030](https://hexagonmath.org/abs/2612.02030)
+- Romanoff upper density below 0.48926165 (v1.2.0) (release) — [DOI 10.5281/zenodo.25157165](https://doi.org/10.5281/zenodo.25157165) · [GitHub](https://github.com/fortunto2/romanoff-c45/releases/tag/v1.2.0)
+- Romanoff’s constant and general-base density certificates (software) — [DOI 10.5281/zenodo.24796676](https://doi.org/10.5281/zenodo.24796676) · [GitHub](https://github.com/fortunto2/romanoff-c45)
+- Densities of primes plus sparse sequences: a survey of bounds and their computational evidence (paper) — [DOI 10.5281/zenodo.25238236](https://doi.org/10.5281/zenodo.25238236)
+- Discovery Lab: verified results (tool) — [GitHub](https://github.com/fortunto2/discovery-lab-results)
+<!-- related-works:end -->
+
 ## Citation
 
 Archived on Zenodo: [doi:10.5281/zenodo.25238124](https://doi.org/10.5281/zenodo.25238124) (all versions).

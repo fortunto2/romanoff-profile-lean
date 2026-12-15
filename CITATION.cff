@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: Please cite this Lean formalization using its concept DOI and the version used.
+title: 'Upper density of the integers p + 2^k in Lean 4: the covering-obstruction bound, its shift model, and exact base-profile averaging'
+type: software
+authors:
+- family-names: Salavatov
+  given-names: Rustam
+license: Apache-2.0
+version: v1.1.1
+doi: 10.5281/zenodo.25238124
+repository-code: https://github.com/fortunto2/romanoff-profile-lean
+references:
+  - type: software
+    title: '45a: Romanoff''s constant, upper density of odd p + 2ᵏ in Lean'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-romanoff-profile-lean
+  - type: article
+    title: 'Romanoff''s constant: new upper and lower bounds and a rigorous enclosure of R_0'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    doi: 10.5281/zenodo.25206004
+  - type: software
+    title: Romanoff upper density below 0.48926165 (v1.2.0)
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/romanoff-c45/releases/tag/v1.2.0
+    doi: 10.5281/zenodo.25157165
+  - type: software
+    title: Romanoff’s constant and general-base density certificates
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/romanoff-c45
+    doi: 10.5281/zenodo.24796676
+  - type: software
+    title: Finite profile theorems for general-base Romanoff obstructions (Lean 4)
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/pbk-profile-lean/tree/v1.0.1
+    version: v1.0.1
+    doi: 10.5281/zenodo.25238122
+  - type: article
+    title: 'Densities of primes plus sparse sequences: a survey of bounds and their computational evidence'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    doi: 10.5281/zenodo.25238236
+  - type: software
+    title: 'Discovery Lab: verified results'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/discovery-lab-results

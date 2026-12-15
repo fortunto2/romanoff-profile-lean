@@ -1,8 +1,19 @@
-# RomanoffProfile — upper density of p + 2ᵏ in Lean 4 (romanoff-profile-lean)
+# Lean 4 proofs of the single-prime Romanoff reduction and the 0.4925 example.
+Run `lake build`, then `bash scripts/verify-comparator.sh` on Linux.
+Cite the formalization using [10.5281/zenodo.25238124](https://doi.org/10.5281/zenodo.25238124).
 
-> RomanoffProfile formalizes an upper bound on the proportion of positive integers that are odd and equal to a prime plus a power of two. Lean’s kernel checks a complete example with upper density at most 0.4925.
+<!-- related-works:start -->
+## Related works
 
-Index of all results: https://github.com/fortunto2/discovery-lab-results
+- Formally verified in Lean 4: [romanoff-profile-lean v1.1.1](https://github.com/fortunto2/romanoff-profile-lean/tree/v1.1.1), [doi:10.5281/zenodo.25238124](https://doi.org/10.5281/zenodo.25238124), Palomar submission pending — the single-prime reduction and the 0.4925 example. The 0.48926165 evaluation is outside the proof. [v1.1.0 archive](https://doi.org/10.5281/zenodo.25238125)
+- Formally verified in Lean 4: [pbk-profile-lean v1.0.1](https://github.com/fortunto2/pbk-profile-lean/tree/v1.0.1), [doi:10.5281/zenodo.25238122](https://doi.org/10.5281/zenodo.25238122), Palomar submission pending — the finite part of Theorem 1, Theorem 2 and Lemma 3 for general bases. Numerical density bounds are outside the proof. [v1.0.0 archive](https://doi.org/10.5281/zenodo.25238123)
+- 45a: Romanoff's constant, upper density of odd p + 2ᵏ in Lean (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-romanoff-profile-lean)
+- Romanoff's constant: new upper and lower bounds and a rigorous enclosure of R_0 (paper) — [DOI 10.5281/zenodo.25206004](https://doi.org/10.5281/zenodo.25206004) · [Hexagon 2612.02030](https://hexagonmath.org/abs/2612.02030)
+- Romanoff upper density below 0.48926165 (v1.2.0) (release) — [DOI 10.5281/zenodo.25157165](https://doi.org/10.5281/zenodo.25157165) · [GitHub](https://github.com/fortunto2/romanoff-c45/releases/tag/v1.2.0)
+- Romanoff’s constant and general-base density certificates (software) — [DOI 10.5281/zenodo.24796676](https://doi.org/10.5281/zenodo.24796676) · [GitHub](https://github.com/fortunto2/romanoff-c45)
+- Densities of primes plus sparse sequences: a survey of bounds and their computational evidence (paper) — [DOI 10.5281/zenodo.25238236](https://doi.org/10.5281/zenodo.25238236)
+- Discovery Lab: verified results (tool) — [GitHub](https://github.com/fortunto2/discovery-lab-results)
+<!-- related-works:end -->
 
 ## What Lean proves
 
@@ -25,10 +36,3 @@ Index of all results: https://github.com/fortunto2/discovery-lab-results
 ## References
 
 - [Tao’s 45a entry at the cited revision](https://github.com/teorth/optimizationproblems/blob/e66ebee7a819bf0864d90ec8b5718833cee1c5a2/constants/45a.md) · [Tao PR #785](https://github.com/teorth/optimizationproblems/pull/785) · [D. N. Giraudin’s averaging lemma](https://hexagonmath.org/2611.00570v1)
-
-## Related repositories
-
-- [discovery-lab-results](https://github.com/fortunto2/discovery-lab-results) — Find each result, its sources, and a verification script.
-- [erdos-757-sidon45](https://github.com/fortunto2/erdos-757-sidon45) — Check Sidon subset sizes for Erdős Problem #757 using witnesses and enumeration data.
-- [romanoff-c45](https://github.com/fortunto2/romanoff-c45) — Inspect numerical certificates for upper bounds on Romanoff’s constant.
-- [superdupercomputer](https://github.com/fortunto2/superdupercomputer) — Run independent CPU jobs with the Rust scheduler `duper`.
